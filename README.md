@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Five Iron Golf provides indoor golf simulators, virtual driving ranges, lessons, events, and league play across multiple locations. Customers can book bays, take lessons, join leagues, and host parties using state‑of‑the‑art Trackman simulators and swing analysis tools. The company also offers franchise opportunities, retail merchandise, and food‑and‑beverage services at its venues.
+Five Iron Golf provides indoor golf simulators, virtual driving ranges, and event spaces in urban locations. Founded in 2015, the company combines technology and design to make golf accessible, fun, and inclusive for players of all skill levels. Their offerings include simulator rentals, lessons, leagues, tournaments, and a retail store for golf equipment and accessories. The business operates multiple venues in New York and other major cities, focusing on data‑driven swing analysis and community‑building experiences.
 
-**Areas:** Indoor Golf · Simulators · Virtual Driving Range · Lessons · Events
+**Areas:** Company · Indoor Golf · Simulators · Virtual Driving Range · Events
 
 ## Five Iron Golf on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Five Iron Golf is published on APIs.io rather than in th
 
 ### APIs (1)
 
-- [Five Iron Golf Support API](https://apis.io/apis/fiveirongolf/five-iron-golf-support-api/) — Support knowledge base providing documentation, FAQs and request submission for Five Iron Golf services.
+- [Five Iron Golf Store API](https://apis.io/apis/fiveirongolf/five-iron-golf-store-api/) — GraphQL API for Five Iron Golf store operations.
 
 ### Published properties
 
@@ -90,7 +90,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fiveirongolf.com/)
+- [Website](https://fiveirongolf.com)
 - [Documentation](https://help.fiveirongolf.com/)
 - [Support](https://help.fiveirongolf.com/hc/en-us)
 - [Blog](https://fiveirongolf.com/blog)
@@ -100,11 +100,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.6** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 14.5** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
